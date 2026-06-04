@@ -1,0 +1,41 @@
+{
+  "Medicines": [
+    {
+      "Id": "f79f9ba5-a19f-4c8a-aa7b-9f1d23a2a46d",
+      "FullName": "Paracetamol 500 mg Tablet",
+      "Notes": "For fever and mild pain.",
+      "ExpiryDate": "2026-06-22T00:00:00+05:30",
+      "Quantity": 45,
+      "Price": 2.50,
+      "Brand": "ABC Health"
+    },
+    {
+      "Id": "73da3ba1-53f3-42c9-a267-f5a16fe4b3c1",
+      "FullName": "Amoxicillin 250 mg Capsule",
+      "Notes": "Prescription antibiotic.",
+      "ExpiryDate": "2027-02-04T00:00:00+05:30",
+      "Quantity": 8,
+      "Price": 7.75,
+      "Brand": "MediLabs"
+    },
+    {
+      "Id": "a23482db-3769-4fec-9664-9d0df1719db5",
+      "FullName": "Cetirizine 10 mg Tablet",
+      "Notes": "Antihistamine.",
+      "ExpiryDate": "2027-10-04T00:00:00+05:30",
+      "Quantity": 60,
+      "Price": 1.25,
+      "Brand": "CarePlus"
+    },
+    {
+      "Id": "315d034b-512b-4308-9746-2e13de27bbb7",
+      "FullName": "Dolo",
+      "Notes": "",
+      "ExpiryDate": "2026-06-05T00:00:00",
+      "Quantity": 10,
+      "Price": 20,
+      "Brand": "CIpla"
+    }
+  ],
+  "Sales": []
+}

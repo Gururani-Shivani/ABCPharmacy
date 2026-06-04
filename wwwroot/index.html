@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ABC Pharmacy Inventory</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <main class="shell">
+        <section class="toolbar" aria-label="Inventory controls">
+            <div>
+                <p class="eyebrow">ABC Pharmacy</p>
+                <h1>Medicine Inventory</h1>
+            </div>
+            <label class="search">
+                <span>Search</span>
+                <input id="searchInput" type="search" placeholder="Medicine name">
+            </label>
+        </section>
+
+        <section class="layout">
+            <section class="panel inventory-panel" aria-labelledby="inventoryHeading">
+                <div class="panel-header">
+                    <div>
+                        <h2 id="inventoryHeading">Available Medicines</h2>
+                        <p id="inventoryCount">Loading medicines...</p>
+                    </div>
+                    <button id="refreshButton" type="button">Refresh</button>
+                </div>
+
+                <div class="legend" aria-label="Color legend">
+                    <span><i class="danger"></i> Expiry within 30 days</span>
+                    <span><i class="warning"></i> Quantity below 10</span>
+                </div>
+
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Medicine</th>
+                                <th>Brand</th>
+                                <th>Expiry Date</th>
+                                <th>Quantity</th>
+                                <th>Price</th>
+                            </tr>
+                        </thead>
+                        <tbody id="medicineRows"></tbody>
+                    </table>
+                </div>
+            </section>
+
+            <aside class="side-stack">
+                <section class="panel" aria-labelledby="addHeading">
+                    <h2 id="addHeading">Add Medicine</h2>
+                    <form id="medicineForm">
+                        <label>Full Name
+                            <input name="fullName" type="text" required>
+                        </label>
+                        <label>Brand
+                            <input name="brand" type="text" required>
+                        </label>
+                        <label>Expiry Date
+                            <input name="expiryDate" type="date" required>
+                        </label>
+                        <div class="field-grid">
+                            <label>Quantity
+                                <input name="quantity" type="number" min="0" required>
+                            </label>
+                            <label>Price
+                                <input name="price" type="number" min="0" step="0.01" required>
+                            </label>
+                        </div>
+                        <label>Notes
+                            <textarea name="notes" rows="3"></textarea>
+                        </label>
+                        <button type="submit">Add Medicine</button>
+                    </form>
+                </section>
+
+                <section class="panel" aria-labelledby="saleHeading">
+                    <h2 id="saleHeading">Record Sale</h2>
+                    <form id="saleForm">
+                        <label>Medicine
+                            <select name="medicineId" required></select>
+                        </label>
+                        <label>Quantity Sold
+                            <input name="quantitySold" type="number" min="1" value="1" required>
+                        </label>
+                        <button type="submit">Save Sale</button>
+                    </form>
+                </section>
+
+                <section class="panel" aria-labelledby="salesHeading">
+                    <h2 id="salesHeading">Recent Sales</h2>
+                    <div id="salesList" class="sales-list"></div>
+                </section>
+            </aside>
+        </section>
+
+        <p id="message" class="message" role="status" aria-live="polite"></p>
+    </main>
+    <script src="/app.js"></script>
+</body>
+</html>
